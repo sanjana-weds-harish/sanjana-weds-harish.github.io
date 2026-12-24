@@ -763,5 +763,15 @@ text-shadow:0 0 .7cqw #fff6d2,0 0 2cqw #ffedb0,0 0 5cqw #ffd873,0 0 9cqw #ffc95c
 section:not(.s2):not(.s3) .in-c:has(.btn){bottom:max(10cqw,calc(68px + env(safe-area-inset-bottom,0px)))}
 }
 </style>
+<style>
+/* scroll cue: low, no background, gentle bounce; dark arrow with a light edge so it stays visible */
+.sdn{bottom:max(2.5cqw,env(safe-area-inset-bottom,0px));background:none;border:0;box-shadow:none}
+.sdn svg{width:36px;height:36px;filter:drop-shadow(0 0 2px #fff7e9) drop-shadow(0 0 4px #fff7e9)}
+.sdn path{stroke:#4a2c14;stroke-width:3.2;animation:none;opacity:1}
+.sdn,.done .sdn{animation:cue 1.6s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-7px)}}
+@media (prefers-reduced-motion:reduce){.sdn,.done .sdn{animation:none}}
+@media (max-width:600px) and (orientation:portrait){.rep{bottom:max(2.5cqw,env(safe-area-inset-bottom,0px))!important}}
+</style>
 </body>
 </html>
