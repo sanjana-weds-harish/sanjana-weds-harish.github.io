@@ -773,5 +773,24 @@ section:not(.s2):not(.s3) .in-c:has(.btn){bottom:max(10cqw,calc(68px + env(safe-
 @media (prefers-reduced-motion:reduce){.sdn,.done .sdn{animation:none}}
 @media (max-width:600px) and (orientation:portrait){.rep{bottom:max(2.5cqw,env(safe-area-inset-bottom,0px))!important}}
 </style>
+<style>
+/* keep headings below the pictures */
+@media (max-width:600px) and (orientation:portrait){
+section.s3 .card .in-c{top:44cqw;bottom:4cqw;justify-content:safe center}
+section.s8 .card .in-c{top:66cqw;bottom:4cqw;justify-content:safe center}
+}
+</style>
+<style>
+/* RSVP slide: button and eco box share one width, with even spacing */
+@media (max-width:600px) and (orientation:portrait){
+section.s8 .in-c .btn,section.s8 .in-c .eco{width:100%;max-width:none;box-sizing:border-box;margin-left:0;margin-right:0}
+section.s8 .in-c .btn{margin-top:4cqw}
+section.s8 .in-c .eco{margin-top:10cqw}
+}
+@media (max-width:600px) and (orientation:portrait) and (max-height:760px){
+section.s8 .win{--h:52cqw!important}
+section.s8 .card .in-c{top:55cqw}
+}
+</style>
 </body>
 </html>
